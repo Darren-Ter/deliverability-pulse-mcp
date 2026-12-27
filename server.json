@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Darren-Ter/deliverability-pulse",
+  "title": "DeliverabilityPulse",
+  "description": "Audit SPF, DMARC, MX, CAA, DNSSEC, MTA-STS, and BIMI email deliverability via Remote MCP.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/Darren-Ter/deliverability-pulse-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://deliverability-pulse.tzyong990808.workers.dev",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://deliverability-pulse.tzyong990808.workers.dev/mcp"
+    }
+  ]
+}
